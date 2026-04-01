@@ -1,0 +1,9 @@
+{
+	"name": "adfnycpayrollmel",
+	"location": "westus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "083b47b0-b1cd-43e3-b62f-ff26536a7a5b",
+		"tenantId": "c2ad16db-562f-44bc-bfe5-4494190c2657"
+	}
+}

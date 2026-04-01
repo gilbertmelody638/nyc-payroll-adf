@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfnycpayrollmel"
+		},
+		"LS_ADLS_NYC_Payroll_accountKey": {
+			"value": ""
+		},
+		"LS_SQLDB_NYC_Payroll_connectionString": {
+			"value": ""
+		},
+		"LS_ADLS_NYC_Payroll_properties_typeProperties_url": {
+			"value": "https://adlsnycpayrollmelodyg.dfs.core.windows.net/"
+		}
+	}
+}
